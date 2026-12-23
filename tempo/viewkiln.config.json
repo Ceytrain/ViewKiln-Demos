@@ -1,0 +1,12 @@
+{
+  "name": "tempo",
+  "entry": "tempo.html",
+  "outDir": "dist-vk",
+  "target": {
+    "width": 800,
+    "height": 480,
+    "strict": true,
+    "colorFormat": "rgb565",
+    "requiredInputs": ["touch"]
+  }
+}

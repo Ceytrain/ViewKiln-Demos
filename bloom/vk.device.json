@@ -1,0 +1,9 @@
+{
+  "device": "waveshare-esp32s3-43",
+  "width": 800,
+  "height": 480,
+  "colorFormat": "rgb565",
+  "inputs": [
+    "touch"
+  ]
+}

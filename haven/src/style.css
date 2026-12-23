@@ -1,0 +1,27 @@
+@font-face { font-family: DM; src: url("./fonts/dm-sans.woff2"); font-weight: 100 1000; }
+@font-face { font-family: Mono; src: url("./fonts/ibm-plex-mono.woff2"); }
+* { box-sizing: border-box; }
+body { margin: 0; background: #101012; user-select: none; }
+#app { display: grid; place-items: center; min-height: 100dvh; }
+main { position: relative; width: 800px; height: 480px; overflow: hidden; font-family: DM; font-size: 16px; font-weight: 500; }
+button { cursor: pointer; font: inherit; display: flex; flex-direction: row; align-items: center; justify-content: center; background: transparent; color: #24241f; border: 0; padding: 0; transition: background-color .2s, color .2s; }
+button:active { opacity: .8; }
+.tag { font-family: Mono; font-size: 13px; letter-spacing: 1px; }
+
+main { color:#142944; background:#0a2038; }
+.coast, .shade { position:absolute; left:0; top:0; width:800px; height:480px; }
+.shade { background:#332470; opacity:.36; }
+.location { position:absolute; left:44px; top:40px; font-weight:700; }
+.reading { position:absolute; left:38px; top:52px; font-size:84px; letter-spacing:-4px; font-weight:700; }
+.caption { position:absolute; left:44px; top:153px; font-size:23px; }
+.boat { position:absolute; left:300px; top:211px; width:84px; height:86px; animation:float 3.4s ease-in-out infinite; }
+@keyframes float { 0%,100% {transform:translateY(0px);} 50% {transform:translateY(-8px);} }
+.waves { position:absolute; left:0; top:329px; width:800px; height:151px; }
+.time { position:absolute; top:417px; width:156px; height:52px; color:#edffff; font-family:Mono; font-size:22px; }
+.t0 { left:40px; }
+.t1 { left:322px; }
+.t2 { left:604px; }
+.marker { position:absolute; width:18px; height:18px; background:#ffbc84; border:3px solid white; border-radius:9px; }
+.m0 { left:109px; top:383px; }
+.m1 { left:391px; top:342px; }
+.m2 { left:673px; top:397px; }

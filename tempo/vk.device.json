@@ -1,0 +1,127 @@
+{
+  "protocol": "VKDP1",
+  "chip": "pc",
+  "width": 800,
+  "height": 480,
+  "colorFormat": "rgb565",
+  "maxBundleBytes": 4294967295,
+  "appFormats": [
+    "VKP1",
+    "VKU1",
+    "VKC1",
+    "VKA2",
+    "VKA2.playback",
+    "VKB1",
+    "VKA2.inputs"
+  ],
+  "capabilities": [
+    {
+      "name": "timer.preset",
+      "id": 2530316587,
+      "arg": "i32",
+      "desc": "Select preset"
+    },
+    {
+      "name": "timer.setProgress",
+      "id": 2854176775,
+      "arg": "i32",
+      "desc": "Preset fraction in 1/1800 units"
+    },
+    {
+      "name": "timer.toggleSound",
+      "id": 359897951,
+      "arg": "none",
+      "desc": "Toggle sound"
+    },
+    {
+      "name": "timer.toggle",
+      "id": 1837977008,
+      "arg": "none",
+      "desc": "Start, pause or resume"
+    },
+    {
+      "name": "timer.reset",
+      "id": 782529539,
+      "arg": "none",
+      "desc": "Reset countdown"
+    }
+  ],
+  "modules": [
+    "timer",
+    "input.touch"
+  ],
+  "properties": [
+    {
+      "name": "timer.sound",
+      "type": "i32",
+      "digits": 0,
+      "unit": ""
+    },
+    {
+      "name": "timer.mode",
+      "type": "i32",
+      "digits": 0,
+      "unit": ""
+    },
+    {
+      "name": "timer.phase",
+      "type": "i32",
+      "digits": 0,
+      "unit": ""
+    },
+    {
+      "name": "timer.progress",
+      "type": "i32",
+      "digits": 0,
+      "unit": "1/1800"
+    },
+    {
+      "name": "timer.seconds",
+      "type": "i32",
+      "digits": 0,
+      "unit": "s"
+    },
+    {
+      "name": "timer.minutesPart",
+      "type": "i32",
+      "digits": 0,
+      "unit": "min"
+    },
+    {
+      "name": "timer.secondsPart",
+      "type": "i32",
+      "digits": 0,
+      "unit": "s"
+    },
+    {
+      "name": "timer.focusMinutes",
+      "type": "i32",
+      "digits": 0,
+      "unit": "min"
+    },
+    {
+      "name": "timer.sessions",
+      "type": "i32",
+      "digits": 0,
+      "unit": ""
+    },
+    {
+      "name": "timer.goal",
+      "type": "text",
+      "digits": 0,
+      "unit": ""
+    },
+    {
+      "name": "timer.last",
+      "type": "text",
+      "digits": 0,
+      "unit": ""
+    }
+  ],
+  "dataVersion": 1,
+  "collections": [],
+  "events": [],
+  "inputs": [
+    "touch"
+  ]
+}

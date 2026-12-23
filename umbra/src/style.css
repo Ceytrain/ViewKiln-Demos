@@ -1,0 +1,42 @@
+@font-face { font-family: DM; src: url("./fonts/dm-sans.woff2"); font-weight: 100 1000; }
+@font-face { font-family: Mono; src: url("./fonts/ibm-plex-mono.woff2"); }
+* { box-sizing: border-box; }
+body { margin: 0; background: #101010; user-select: none; }
+#app { display: grid; place-items: center; min-height: 100dvh; }
+main { position: relative; width: 800px; height: 480px; overflow: hidden; font-family: DM; font-size: 16px; font-weight: 500; }
+button { cursor: pointer; font: inherit; display: flex; flex-direction: row; align-items: center; justify-content: center; background: transparent; color: #242424; border: 0; padding: 0; transition: background-color .2s, color .2s; }
+button:active { opacity: .8; }
+.tag { font-family: Mono; font-size: 13px; letter-spacing: 1px; }
+
+main { background:#080808; color:#f6f6f6; }
+.sky { position:absolute; left:0; top:0; width:800px; height:480px; }
+.rays { position:absolute; left:73px; top:26px; width:380px; height:380px; animation:orbit 36s linear infinite; }
+@keyframes orbit { 0% { transform:rotate(0deg); } 50% { transform:rotate(180deg); } 100% { transform:rotate(360deg); } }
+.sun, .moon { position:absolute; left:143px; top:96px; width:240px; height:240px; }
+.guide { position:absolute; left:63px; top:50px; width:400px; height:340px; }
+.vertical { position:absolute; left:200px; top:0; width:1px; height:332px; background:#a3bccb; }
+.horizontal { position:absolute; left:0; top:166px; width:400px; height:1px; background:#a3bccb; }
+.focus { position:absolute; left:176px; top:142px; width:48px; height:48px; border:1px solid #a3bccb; border-radius:24px; }
+.serial { position:absolute; left:24px; top:21px; }
+.mark { position:absolute; left:203px; top:449px; color:#b6b6b6; }
+.ruler { position:absolute; left:50px; top:397px; width:426px; height:38px; }
+.needle { position:absolute; left:61px; top:405px; width:4px; height:30px; background:#ffffff; }
+.dial { position:absolute; left:63px; top:21px; width:400px; height:429px; margin:0; cursor:ew-resize; opacity:0; touch-action:none; appearance:none; }
+.dial::-webkit-slider-thumb { appearance:none; width:1px; height:1px; }
+.dial::-moz-range-thumb { width:1px; height:1px; border:0; }
+.panel { position:absolute; left:526px; top:12px; width:262px; height:456px; border-radius:26px; background:#202020; }
+.title { position:absolute; left:552px; top:33px; font-size:48px; font-weight:700; letter-spacing:-2px; }
+.caption { position:absolute; left:555px; top:99px; color:#bcbcbc; }
+.phase { position:absolute; left:552px; top:130px; font-size:72px; font-weight:700; color:#efefef; }
+.percent { position:absolute; left:707px; top:190px; }
+.status { position:absolute; left:555px; top:222px; font-size:22px; }
+button { position:absolute; top:274px; width:53px; height:48px; background:#383838; border-radius:14px; color:#f5f5f5; font-size:17px; font-weight:700; }
+.start { left:548px; }
+.align { left:608px; background:#efefef; color:#141414; width:98px; }
+.end { left:713px; }
+.corona, .target { left:548px; width:218px; }
+.corona { top:338px; }
+.target { top:397px; }
+.led { position:absolute; left:734px; width:9px; height:9px; border-radius:5px; }
+.warm { top:358px; background:#efefef; }
+.cold { top:417px; background:#a3bccb; }

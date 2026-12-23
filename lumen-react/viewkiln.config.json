@@ -1,0 +1,12 @@
+{
+  "entry": "src/App.tsx",
+  "frontend": "web",
+  "name": "lumen-react",
+  "outDir": "dist-vk",
+  "target": {
+    "colorFormat": "rgb565",
+    "height": 480,
+    "strict": true,
+    "width": 800
+  }
+}

@@ -1,0 +1,30 @@
+@font-face { font-family: DM; src: url("./fonts/dm-sans.woff2"); font-weight: 100 1000; }
+@font-face { font-family: Mono; src: url("./fonts/ibm-plex-mono.woff2"); }
+* { box-sizing: border-box; }
+body { margin: 0; background: #101012; user-select: none; }
+#app { display: grid; place-items: center; min-height: 100dvh; }
+main { position: relative; width: 800px; height: 480px; overflow: hidden; font-family: DM; font-size: 16px; font-weight: 500; }
+button { cursor: pointer; font: inherit; display: flex; flex-direction: row; align-items: center; justify-content: center; background: transparent; color: #24241f; border: 0; padding: 0; transition: background-color .2s, color .2s; }
+button:active { opacity: .8; }
+.tag { font-family: Mono; font-size: 13px; letter-spacing: 1px; }
+
+main { background:#202d29; color:#1e2e24; }
+.map { position:absolute; left:0; top:0; width:800px; height:480px; }
+.title { position:absolute; left:325px; top:32px; color:#eef6e8; }
+.pin { position:absolute; width:32px; height:32px; border-radius:16px; border:5px solid white; background:#ff662a; animation:pulse 1.6s ease-in-out infinite; }
+@keyframes pulse { 0%,100% {transform:scale(1);} 50% {transform:scale(1.22);} }
+.first { left:497px; top:265px; }
+.second { left:599px; top:131px; }
+.low { left:439px; top:174px; }
+.high { left:607px; top:99px; }
+.panel { position:absolute; top:22px; left:22px; width:266px; height:436px; border-radius:22px; background:#f0f5e8; }
+.arrow { position:absolute; top:48px; left:46px; width:62px; height:62px; }
+.step { position:absolute; left:193px; top:54px; }
+.meters { position:absolute; left:44px; top:117px; font-weight:800; font-size:68px; letter-spacing:-3px; }
+.road { position:absolute; left:49px; top:200px; font-size:25px; font-weight:600; }
+.line { position:absolute; top:254px; left:49px; width:211px; height:1px; background:#b9c5b5; }
+.climb { position:absolute; left:49px; top:285px; }
+.height { position:absolute; left:49px; top:302px; font-weight:700; font-size:34px; }
+button { position:absolute; height:60px; font-size:19px; font-weight:700; border-radius:14px; }
+.next { left:46px; top:374px; width:218px; background:#c1f65c; }
+.swap { left:596px; top:398px; width:182px; background:#f0f5e8; }

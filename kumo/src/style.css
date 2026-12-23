@@ -1,0 +1,31 @@
+@font-face { font-family: DM; src: url("./fonts/dm-sans.woff2"); font-weight: 100 1000; }
+@font-face { font-family: Mono; src: url("./fonts/ibm-plex-mono.woff2"); }
+* { box-sizing: border-box; }
+body { margin: 0; background: #101012; user-select: none; }
+#app { display: grid; place-items: center; min-height: 100dvh; }
+main { position: relative; width: 800px; height: 480px; overflow: hidden; font-family: DM; font-size: 16px; font-weight: 500; }
+button { cursor: pointer; font: inherit; display: flex; flex-direction: row; align-items: center; justify-content: center; background: transparent; color: #24241f; border: 0; padding: 0; transition: background-color .2s, color .2s; }
+button:active { opacity: .8; }
+.tag { font-family: Mono; font-size: 13px; letter-spacing: 1px; }
+
+main { background: #f3f0e6; color: #24241f; }
+.model { position:absolute; left:38px; top:33px; }
+.brand { position:absolute; left:34px; top:41px; font-size:84px; font-weight:900; letter-spacing:-5px; }
+.dot { position:absolute; left:39px; top:176px; width:10px; height:10px; border-radius:5px; background:#ee5023; }
+.status { position:absolute; left:58px; top:172px; }
+.mode { position:absolute; left:36px; top:184px; font-size:46px; font-weight:600; }
+.label { position:absolute; left:39px; top:273px; }
+.key { position:absolute; top:302px; width:84px; height:54px; border-radius:12px; background:#e2dfd4; font-size:21px; font-weight:700; }
+.k0 { left:38px; }
+.k1 { left:130px; }
+.k2 { left:222px; }
+.active { background:#fa5422; }
+.hit { background:transparent; }
+.power { position:absolute; left:38px; top:371px; width:268px; height:66px; background:#24241f; color:white; font-size:21px; border-radius:33px; }
+.rim { position:absolute; left:350px; top:26px; width:428px; height:428px; border-radius:214px; background:#dedbcf; }
+.guard { position:absolute; left:363px; top:39px; width:402px; height:402px; }
+.fan { position:absolute; left:374px; top:50px; width:380px; height:380px; }
+.slow { animation: spin 9s linear infinite; }
+.medium { animation: spin 4s linear infinite; }
+.fast { animation: spin 1.5s linear infinite; }
+@keyframes spin { 0% {transform:rotate(0deg);} 50% {transform:rotate(180deg);} 100% {transform:rotate(360deg);} }

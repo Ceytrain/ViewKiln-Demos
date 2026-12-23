@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+<defs><linearGradient id="hill" x2="0" y2="1"><stop stop-color="#c9fb66"/><stop offset="1" stop-color="#23362a"/></linearGradient></defs><rect width="800" height="480" fill="#202d29"/>
+<path d="M316 80h449 M333 64v300" stroke="#49574a"/>
+<path d="M316 120h449 M393 64v300" stroke="#49574a"/>
+<path d="M316 160h449 M453 64v300" stroke="#49574a"/>
+<path d="M316 200h449 M513 64v300" stroke="#49574a"/>
+<path d="M316 240h449 M573 64v300" stroke="#49574a"/>
+<path d="M316 280h449 M633 64v300" stroke="#49574a"/>
+<path d="M316 320h449 M693 64v300" stroke="#49574a"/>
+<path d="M316 360h449 M753 64v300" stroke="#49574a"/>
+<path d="M310 310L336 288L344 295L388 250L404 260L455 190L493 217L515 200L542 214L572 161L588 174L623 115L650 133L689 87L712 126L728 108L766 142V365H310Z" fill="url(#hill)"/>
+<path d="M310 362H765" stroke="#c9fb66"/>
+</svg>

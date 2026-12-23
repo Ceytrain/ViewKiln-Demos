@@ -1,0 +1,6 @@
+node_modules/
+dist/
+dist-vk/
+build/
+vk-env.d.ts
+.local/

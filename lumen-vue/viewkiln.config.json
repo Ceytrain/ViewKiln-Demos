@@ -1,0 +1,12 @@
+{
+  "entry": "src/App.vue",
+  "frontend": "web",
+  "name": "lumen-vue",
+  "outDir": "dist-vk",
+  "target": {
+    "colorFormat": "rgb565",
+    "height": 480,
+    "strict": true,
+    "width": 800
+  }
+}
