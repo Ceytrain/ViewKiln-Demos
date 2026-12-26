@@ -8,13 +8,15 @@ A paper fan timer with two 800 × 480 entry points. Run these commands in this p
 
 ## Native preview
 
-With CMake 3.19+, a C compiler and the ViewKiln-Runtime source checkout, run
+Use CMake 3.19+ and a C compiler. Run the following from the Tempo directory in a recursive ViewKiln checkout. For a standalone project, append `-DVK_RUNTIME=/path/to/ViewKiln-Runtime` to the first command.
 
 ```sh
-cmake -S hmi -B build -DVK_RUNTIME=/path/to/ViewKiln-Runtime
+cmake -S hmi -B build
 cmake --build build --config Release
 ```
 
-The parent ViewKiln checkout supplies the default Runtime path. The PC Host reserves one canvas for compositing (1,152,000 bytes of RGB565 + alpha). This desktop policy is separate from the device workspace. `frames` reads lines such as `0 - 0 0` from standard input (milliseconds, input, x, y) and writes RGB565 frames to standard output. Pass your package path as the first argument, default `dist-vk/tempo.vkp`. If the build includes the graphical `tempo` host, place `tempo.vkp` beside its executable. Select the ten-second preset to try start, pause, resume and reset.
+The PC Host reserves one canvas for compositing (1,152,000 bytes of RGB565 + alpha), separate from the device workspace. It advances the timer once per frame and draws in horizontal bands so nested effects can share that canvas. For example, the rotated stamp needs scratch space while the records page fades in.
+
+`frames` reads lines such as `0 - 0 0` from standard input (milliseconds, input, x, y) and writes one complete RGB565 frame per line to standard output. Pass your package path as the first argument, default `dist-vk/tempo.vkp`. If the build includes the graphical `tempo` host, place `tempo.vkp` beside its executable. Select the ten-second preset to try start, pause, resume and reset.
 
 Retain [third-party notices](public/THIRD_PARTY_NOTICES.txt) with distributions, including the embedded Tabler icons and fonts.

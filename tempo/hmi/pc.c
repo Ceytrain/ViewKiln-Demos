@@ -44,7 +44,14 @@ static int step(void *user, uint32_t now, char kind, int x, int y)
     // identifies a widget, interprets gestures or computes presentation.
     if(kind=='u'||kind=='c') CHECK(vk_app_dispatch(h->session.app, 1001, 0, now));
     CHECK(vk_app_dispatch(h->session.app, 1002, kind=='m', now));
-    CHECK(vk_app_render_region(h->session.app,&h->draw,0,0,WIDTH,HEIGHT));
+    /* Reserve room for nested layers in the same canvas. Rotated sources
+     * can exceed a band, so each render must still pass the capacity check. */
+    const int band = LAYER_PIXELS / WIDTH / VK_LAYER_MAX_DEPTH;
+    CHECK(band > 0);
+    for(int y0=0;y0<HEIGHT;y0+=band) {
+        int rows = HEIGHT-y0 < band ? HEIGHT-y0 : band;
+        CHECK(vk_app_render_region(h->session.app,&h->draw,0,y0,WIDTH,rows));
+    }
     return 0;
 }
 
