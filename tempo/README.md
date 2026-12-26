@@ -15,7 +15,7 @@ cmake -S hmi -B build
 cmake --build build --config Release
 ```
 
-The PC Host reserves one canvas for compositing (1,152,000 bytes of RGB565 + alpha), separate from the device workspace. It advances the timer once per frame and draws in horizontal bands so nested effects can share that canvas. For example, the rotated stamp needs scratch space while the records page fades in.
+The PC Host reserves one canvas for compositing (1,152,000 bytes of RGB565 + alpha), separate from the device workspace. It advances the timer once and requests one frame. Use the matching Runtime from the recursive checkout. It partitions isolated layers as needed, including when the rotated stamp appears during a page fade. Older SDKs without this support can fail during transitions.
 
 `frames` reads lines such as `0 - 0 0` from standard input (milliseconds, input, x, y) and writes one complete RGB565 frame per line to standard output. Pass your package path as the first argument, default `dist-vk/tempo.vkp`. If the build includes the graphical `tempo` host, place `tempo.vkp` beside its executable. Select the ten-second preset to try start, pause, resume and reset.
 
