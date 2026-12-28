@@ -8,6 +8,7 @@
   "appFormats": [
     "VKP1",
     "VKU1",
+    "VKU1.shadowMasks",
     "VKC1",
     "VKA2",
     "VKA2.playback",
